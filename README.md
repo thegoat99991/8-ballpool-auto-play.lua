@@ -1,0 +1,1 @@
+# 8-ballpool-auto-play.lua
